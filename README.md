@@ -33,7 +33,7 @@ Service Presentation: Showcase the different digital services offered by NOVA in
 Project Showcase: Provide a platform to display creative projects and highlight the studio’s digital capabilities.
 
 ## Live Demo
-Check out the live demo of the project: 
+Check out the live demo of the project: https://cohort-2-682e.onrender.com
 ## Features
 Responsive Design: The website is optimized for desktop, tablet, and mobile devices.
 Modern User Interface: A clean, simple, and visually appealing layout that enhances the user experience.
